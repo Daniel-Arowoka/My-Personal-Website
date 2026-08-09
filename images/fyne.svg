@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-name="Layer 2" viewBox="0 0 195.81 116"><path d="M26.12 0C17.86.08 11.78 1.95 8.07 5.56c-3.72 3.61-5.6 9.71-5.6 18.13v5.2H0v1.39h2.47v56.84h8.71V30.28h9.29v-1.39h-9.29v-5.2c0-7.85 1.17-13.58 3.49-17.03 2.3-3.42 6.15-5.19 11.45-5.27h.23V0h-.24Zm50.76 32.54c-.12-.64-.45-1.37-.98-2.16-.54-.81-.97-1.29-1.33-1.47l-.15-.08-1 .98.18.16c1.2 1.1 1.81 2.76 1.81 4.91s-.46 4.09-1.39 5.68L56.26 76.7 38.17 28.89h-8.74l22 58.08.02.05-9.78 20.46c-2.07 4.66-5.08 7.02-8.96 7.02-1.39 0-2.99-.23-4.76-.69l-.3-.08v1.41l.18.04c2.21.54 4.17.82 5.82.82 3.77 0 6.97-2.81 9.51-8.34l9.88-20.68 22.59-46.22c.95-2.17 1.43-4.34 1.43-6.45 0-.55-.06-1.15-.18-1.78Zm58.56 53.2-1.32-.23c-.87-.07-1.74-.68-2.6-1.81-.87-1.15-1.31-2.83-1.31-5V42.52c0-3.81-1.01-6.97-3-9.39-1.28-1.49-3.32-2.66-6.05-3.48-2.71-.81-6.28-1.22-10.6-1.22s-8.4 1.48-12.03 4.38c-3.25 2.6-5.61 5.41-7.03 8.36V28.88h-8.71v58.23h8.71V45.87c0-3 2-6.46 5.93-10.29 3.94-3.83 8.43-5.77 13.36-5.77 2.38 0 4.41.38 6.01 1.13 3.12 1.64 4.7 5.5 4.7 11.47V78.7l.12 1.96c.08 1.45 1 2.9 2.73 4.32 1.72 1.42 4.25 2.13 7.5 2.13h7.41v-1.39h-3.84Zm60.37-33.28v-1.39c0-7.43-2.24-13.12-6.67-16.93-4.42-3.8-9.93-5.72-16.39-5.72-8.03 0-14.74 2.71-19.93 8.04-5.2 5.33-7.83 12.93-7.83 22.57s2.52 16.9 7.49 21.54c4.96 4.64 11.49 7 19.4 7s15.05-1.21 21.32-3.6l.23-.09-.54-1.23-.21.08c-6.06 2.29-13.08 3.45-20.86 3.45-5.46 0-9.93-2.22-13.28-6.61-3.36-4.4-5.07-11.43-5.07-20.89 0-2.14.11-4.24.33-6.24h42.03Zm-8.47-1.39h-33.37c.95-6.58 3.16-11.81 6.55-15.56 3.43-3.78 7.38-5.7 11.76-5.7s7.99 1.76 10.76 5.23c2.75 3.45 4.19 8.84 4.3 16.03" data-name="Layer 1" style="fill:#222834"/><!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

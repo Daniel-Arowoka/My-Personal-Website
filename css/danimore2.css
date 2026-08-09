@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --letter-spacing: 1px;
+  --opacity-1: 0.5;
+  --opacity-2: 1;
+  --opacity-3: 0.75;
+  --fw-thin: 100;
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: rgba(255, 205, 244, 0.062);
+}
+
+h1 {
+  text-align: center;
+  margin: 40px;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 1px 5px -3px;
+  border-radius: 40px;
+  margin: 5px;
+}
+
+.card img {
+  width: 100%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.main-container {
+  display: flex;
+  margin-bottom: 40px;
+  align-items: stretch;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin: 10px;
+  padding: 15px;
+}
+
+.month {
+  position: relative;
+  bottom: 10px;
+}
+
+.supply {
+  min-height: 125px;
+  margin-bottom: 30px;
+  position: relative;
+  top: 15px;
+}
+
+.supply p {
+  font-size: 14px;
+  opacity: var(--opacity-1);
+  letter-spacing: var(--letter-spacing);
+  font-weight: var(--fw-semibold);
+}
+
+.supply .nomber {
+  font-size: 55px;
+  opacity: var(--opacity-2);
+  font-weight: var(--fw-regular);
+}
+
+.supply .nomber span {
+  font-size: 22px;
+  font-weight: var(--fw-light);
+}
+
+.supply .card-1 {
+  position: relative;
+  top: 50px;
+}
+
+.number {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3px;
+}
+
+.number span {
+  font-size: 22px;
+  font-weight: var(--fw-light);
+  opacity: var(--opacity-1);
+}
+
+.supply .number p {
+  font-size: 55px;
+  opacity: var(--opacity-2);
+  font-weight: var(--fw-regular);
+}
+
+.number div {
+  font-size: 14px;
+  background: #ccc;
+  padding: 5px 15px;
+  border-radius: 40px;
+}
+
+.aside {
+  font-size: 14px;
+  opacity: var(--opacity-1);
+}
+
+.info {
+  border-top: 0.5px solid #ccc;
+  flex: 1;
+}
+
+.ml {
+  font-size: 13px;
+  opacity: var(--opacity-1);
+}
+
+.text {
+  border-top: 0.5px solid #ccc;
+  padding: 15px 0;
+  opacity: var(--opacity-3);
+}
+
+.number .percentage {
+  font-size: 12px;
+  letter-spacing: var(--letter-spacing);
+}
+
+.number .percentage-2 {
+  background: rgba(144, 238, 144, 0.45);
+}
+
+.plated {
+  display: flex;
+  justify-content: space-between;
+}
+
+.serum {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.serum span {
+  margin: auto  0;
+}
+
+.text-3 {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 0.5px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.text span {
+  opacity: var(--opacity-1);
+}
+
+.additional-info {
+  font-size: 14px;
+  opacity: var(--opacity-1);
+  font-weight: var(--fw-semibold);
+  position: relative;
+  bottom: 10px;
+  letter-spacing: var(--letter-spacing);
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 20px 25px;
+  width: 100%;
+  border-radius: 40px;
+  outline: none;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: var(--fw-medium);
+  color: #fff;
+  background: linear-gradient(45deg, #ccc, #000);
+  letter-spacing: var(--letter-spacing);
+  
+}
+
+.another {
+  position: relative;
+}
+
+.third {
+  margin: 20px 0;
+  width: 100%;
+}
+
+.pluss {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  background: #cccccca1;
+  padding: 15px 20px;
+  border-radius: 40px;
+  font-weight: var(--fw-medium);
+  font-size: 20px;
+  color: #f4f4f4;
+  letter-spacing: var(--letter-spacing);
+  margin: 0 10px;
+}
+
+.plus {
+  border: 1px solid #f4f4f4;
+  border-radius: 50px;
+  text-align: center;
+  width: 50px;
+  height: 40%;
+  background: #333;
+  font-size: 30px;
+}
+
+.pluss:hover {
+  background-color: #333;
+}
+
+ .hero {
+   max-width: 900px;
+   font-weight: var(--fw-medium);
+   font-size: clamp(45px, 6vw, 80px);
+    background: linear-gradient(
+        180deg,
+        #b9cddd,
+        #526b86,
+        #101725
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+
+
+
+
+
+
+
