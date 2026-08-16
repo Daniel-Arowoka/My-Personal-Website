@@ -40,7 +40,6 @@ h1 {
 
 .card img {
   width: 100%;
-  object-fit: cover;
   cursor: pointer;
 }
 
@@ -161,7 +160,7 @@ h1 {
 }
 
 .serum span {
-  margin: auto  0;
+  margin: auto 0;
 }
 
 .text-3 {
@@ -196,7 +195,6 @@ h1 {
   color: #fff;
   background: linear-gradient(45deg, #ccc, #000);
   letter-spacing: var(--letter-spacing);
-  
 }
 
 .another {
@@ -218,51 +216,71 @@ h1 {
   justify-content: space-between;
   align-items: center;
   gap: 5px;
-  background: #cccccca1;
-  padding: 15px 20px;
+  padding: 15px 30px;
   border-radius: 40px;
   font-weight: var(--fw-medium);
   font-size: 20px;
-  color: #f4f4f4;
   letter-spacing: var(--letter-spacing);
   margin: 0 10px;
+  background: #cccccca1;
 }
 
 .plus {
   border: 1px solid #f4f4f4;
-  border-radius: 50px;
   text-align: center;
-  width: 50px;
-  height: 40%;
+  width: 60px;
+  padding: 12px;
+  height: 60px;
+  border-radius: 50%;
   background: #333;
-  font-size: 30px;
+  color: #ffffff;
+  font-size: 22px;
 }
 
 .pluss:hover {
   background-color: #333;
+  color: #fff;
 }
 
- .hero {
-   max-width: 900px;
-   font-weight: var(--fw-medium);
-   font-size: clamp(45px, 6vw, 80px);
-    background: linear-gradient(
-        180deg,
-        #b9cddd,
-        #526b86,
-        #101725
-    );
+.hero {
+  max-width: 900px;
+  font-weight: var(--fw-medium);
+  font-size: clamp(45px, 6vw, 80px);
+  background: linear-gradient(180deg, #b9cddd, #526b86, #101725);
 
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
+@media screen and (max-width: 813px) {
+  
 
+  .main-container {
+    display: block;
+    margin-right: 10px;
+  }
 
+  .pluss .plus {
+    width: 30px;
+    height: 30px;
+    border-radius: 70%;
+    padding: 0 5px;
+  }
 
+  .pluss {
+    font-size: 15px;
+  }
 
+  .pluss:hover {
+    color: #fff;
+  }
 
+  .pluss .plus {
+    height: 40px;
+    width: 60px;
+    padding: 3px;   
+  }
 
-
-
+  
+}
